@@ -1,0 +1,434 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TechBridge by Baselink Services Limited — bridging learning to real-world experience through practical technology programs and a 30-Day Practical Internship." />
+  <title>TechBridge by Baselink Services Limited | Bridging Learning to Real-World Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/techbridge-logo.png" />
+  <script>
+    (function () {
+      let theme;
+      try {
+        theme = localStorage.getItem('tb-theme');
+      } catch (error) {
+        console.warn('Theme preference unavailable; using system setting.', error);
+        theme = null;
+      }
+
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="logo" aria-label="TechBridge home">
+        <img src="images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited logo" class="logo__img" />
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link is-active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#programs" class="nav__link">Programs</a></li>
+        <li><a href="#internship" class="nav__link">Internship</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" type="button"
+                  aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </li>
+        <li>
+          <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary nav__cta" target="_blank" rel="noopener">Apply Now</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="eyebrow">TechBridge by Baselink Services Limited</span>
+          <h1 class="hero__title">Bridging Learning to <span class="text-accent">Real-World Experience</span></h1>
+          <p class="hero__text">
+            TechBridge empowers aspiring technology professionals with practical learning opportunities,
+            hands-on projects, and industry-relevant experience to help them grow their skills and prepare
+            for real-world challenges.
+          </p>
+          <div class="hero__actions">
+            <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary" target="_blank" rel="noopener">Apply for Internship</a>
+            <a href="#programs" class="btn btn--ghost">Explore Programs</a>
+          </div>
+          <ul class="hero__tags" aria-label="Programs offered">
+            <li>Data Analytics</li>
+            <li>Web Development</li>
+            <li>30-Day Internship</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <!-- Tech-inspired illustration built with SVG -->
+          <div class="hero__code-card">
+            <div class="code-card__bar"><span></span><span></span><span></span></div>
+            <pre class="code-card__body"><code>&lt;<span class="c-tag">TechBridge</span>&gt;
+  <span class="c-key">learn</span>()  <span class="c-comment">// practical skills</span>
+  <span class="c-key">build</span>()   <span class="c-comment">// real projects</span>
+  <span class="c-key">grow</span>()    <span class="c-comment">// real-world experience</span>
+&lt;/<span class="c-tag">TechBridge</span>&gt;</code></pre>
+          </div>
+          <div class="hero__chart-card">
+            <span class="chart-card__label">Learning Growth</span>
+            <svg viewBox="0 0 160 60" class="chart-card__svg" role="presentation">
+              <polyline points="0,50 25,42 50,44 75,28 100,22 125,12 150,6" fill="none" stroke="#06B6D4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="150" cy="6" r="4" fill="#2563EB"/>
+            </svg>
+          </div>
+          <div class="hero__orbit"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__inner">
+        <div class="about__visual reveal" aria-hidden="true">
+          <div class="about__panel">
+            <div class="about__panel-row">
+              <span class="about__dot about__dot--blue"></span>
+              <span class="about__bar"></span>
+            </div>
+            <div class="about__panel-row">
+              <span class="about__dot about__dot--cyan"></span>
+              <span class="about__bar about__bar--short"></span>
+            </div>
+            <div class="about__panel-row">
+              <span class="about__dot about__dot--navy"></span>
+              <span class="about__bar"></span>
+            </div>
+            <div class="about__grid">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">About TechBridge</span>
+          <h2 class="section__title">Building Skills. Creating Opportunities.</h2>
+          <p class="section__text">
+            TechBridge is an initiative by Baselink Services Limited focused on bridging the gap between
+            learning and practical technology experience. We believe that the best way to grow in
+            technology is by doing — applying knowledge to real tasks, projects, and challenges.
+          </p>
+          <p class="section__text">
+            Our approach centers on practical technology education, skill development, and hands-on
+            learning that prepares individuals for real-world opportunities. Whether you are a student,
+            a beginner, or someone looking to strengthen your practical abilities, TechBridge provides
+            a structured environment to learn and grow.
+          </p>
+          <ul class="about__list">
+            <li>Practical technology education</li>
+            <li>Hands-on, project-based learning</li>
+            <li>Skill development for real-world readiness</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMS ============ -->
+    <section class="section programs" id="programs">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Our Programs</span>
+          <h2 class="section__title">Explore Our Programs</h2>
+          <p class="section__text section__text--center">
+            Develop practical skills through focused learning experiences designed to help you grow in technology.
+          </p>
+        </div>
+
+        <div class="programs__grid">
+          <!-- Program 1 -->
+          <article class="program-card reveal">
+            <div class="program-card__visual program-card__visual--analytics" aria-hidden="true">
+              <svg viewBox="0 0 320 180" role="presentation">
+                <rect x="24" y="112" width="34" height="44" rx="4" fill="#2563EB" opacity="0.85"/>
+                <rect x="72" y="84" width="34" height="72" rx="4" fill="#06B6D4" opacity="0.9"/>
+                <rect x="120" y="60" width="34" height="96" rx="4" fill="#2563EB" opacity="0.7"/>
+                <rect x="168" y="96" width="34" height="60" rx="4" fill="#06B6D4" opacity="0.75"/>
+                <rect x="216" y="44" width="34" height="112" rx="4" fill="#2563EB"/>
+                <polyline points="24,100 89,72 137,48 185,80 233,32" fill="none" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+                <circle cx="233" cy="32" r="6" fill="#06B6D4"/>
+              </svg>
+            </div>
+            <div class="program-card__body">
+              <h3 class="program-card__title">Data Analytics</h3>
+              <p class="program-card__text">
+                Develop an understanding of how data can be collected, organized, analyzed, and transformed
+                into meaningful insights that support better decisions.
+              </p>
+              <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="link-arrow" target="_blank" rel="noopener">
+                Explore Program
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 2 -->
+          <article class="program-card reveal">
+            <div class="program-card__visual program-card__visual--web" aria-hidden="true">
+              <svg viewBox="0 0 320 180" role="presentation">
+                <rect x="24" y="24" width="272" height="132" rx="10" fill="#101B36"/>
+                <rect x="24" y="24" width="272" height="26" rx="10" fill="#1E2A4A"/>
+                <circle cx="44" cy="37" r="5" fill="#06B6D4"/>
+                <circle cx="62" cy="37" r="5" fill="#2563EB"/>
+                <circle cx="80" cy="37" r="5" fill="#F8FAFC" opacity="0.4"/>
+                <rect x="46" y="72" width="120" height="10" rx="5" fill="#2563EB"/>
+                <rect x="46" y="92" width="90" height="10" rx="5" fill="#06B6D4" opacity="0.85"/>
+                <rect x="46" y="112" width="140" height="10" rx="5" fill="#F8FAFC" opacity="0.3"/>
+                <rect x="184" y="72" width="90" height="66" rx="8" fill="#2563EB" opacity="0.18"/>
+                <rect x="196" y="84" width="66" height="8" rx="4" fill="#06B6D4"/>
+                <rect x="196" y="100" width="50" height="8" rx="4" fill="#F8FAFC" opacity="0.4"/>
+                <rect x="196" y="116" width="58" height="8" rx="4" fill="#F8FAFC" opacity="0.25"/>
+              </svg>
+            </div>
+            <div class="program-card__body">
+              <h3 class="program-card__title">Web Development</h3>
+              <p class="program-card__text">
+                Learn how websites are structured, designed, and developed while building practical skills
+                in creating functional and responsive web experiences.
+              </p>
+              <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="link-arrow" target="_blank" rel="noopener">
+                Explore Program
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTERNSHIP ============ -->
+    <section class="section internship" id="internship">
+      <div class="container internship__inner">
+        <div class="internship__content reveal">
+          <span class="eyebrow eyebrow--light">Featured Program</span>
+          <h2 class="section__title section__title--light">30-Day Practical Internship</h2>
+          <p class="section__text section__text--light">
+            Take your learning further with the TechBridge 30-Day Practical Internship. Gain practical
+            exposure through hands-on activities and project-based learning designed to help you apply
+            your knowledge.
+          </p>
+          <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary btn--lg" target="_blank" rel="noopener">Start Your Application</a>
+        </div>
+
+        <ul class="internship__benefits">
+          <li class="benefit-card reveal">
+            <span class="benefit-card__icon" aria-hidden="true">01</span>
+            <h3>Practical Experience</h3>
+            <p>Apply your knowledge through practical activities and projects.</p>
+          </li>
+          <li class="benefit-card reveal">
+            <span class="benefit-card__icon" aria-hidden="true">02</span>
+            <h3>Skill Development</h3>
+            <p>Strengthen your technical and problem-solving abilities.</p>
+          </li>
+          <li class="benefit-card reveal">
+            <span class="benefit-card__icon" aria-hidden="true">03</span>
+            <h3>Project-Based Learning</h3>
+            <p>Gain experience working on practical tasks.</p>
+          </li>
+          <li class="benefit-card reveal">
+            <span class="benefit-card__icon" aria-hidden="true">04</span>
+            <h3>Recommendation Letter</h3>
+            <p>Participants may receive a recommendation letter based on successful participation and performance.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE ============ -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Why TechBridge</span>
+          <h2 class="section__title">Why Choose TechBridge?</h2>
+          <p class="section__text section__text--center">
+            A focused environment built around practical growth and real-world readiness.
+          </p>
+        </div>
+
+        <div class="why__grid">
+          <article class="feature-card reveal">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Practical Learning</h3>
+            <p>Learn by doing through activities that turn concepts into applied skills.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 21V7l9-4 9 4v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 21v-6h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Real-World Experience</h3>
+            <p>Engage with tasks that reflect the kind of work done in technology environments.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m7 15 4-4 3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Skill Development</h3>
+            <p>Build technical ability and problem-solving confidence step by step.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M2 12h4m12 0h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <h3>Career Preparation</h3>
+            <p>Develop the practical foundation that supports future opportunities in technology.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMMUNITY ============ -->
+    <section class="section community" id="community">
+      <div class="container community__inner reveal">
+        <div class="community__content">
+          <h2 class="section__title section__title--light">Grow Together With the TechBridge Community</h2>
+          <p class="section__text section__text--light">
+            Connect with fellow learners, stay informed about TechBridge opportunities, and become part of
+            a community interested in learning and growing through technology.
+          </p>
+        </div>
+        <a href="https://chat.whatsapp.com/ClAAKCRzYWk7WzLwB2FkLk?s=cl&p=a&iam=2" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="btn__icon"><path d="M20 3.9A11 11 0 0 0 3.5 17.5L2 22l4.6-1.5A11 11 0 1 0 20 3.9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 8.5c0 4 3 7 7 7 .6 0 1.5-.6 1.5-1.2l-1.8-1.1-1.1 1c-1.2-.5-2.4-1.7-2.9-2.9l1-1.1-1.1-1.8c-.6 0-1.2.9-1.2 1.5Z" fill="currentColor"/></svg>
+          Join Our WhatsApp Community
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Contact</span>
+          <h2 class="section__title">Let's Connect</h2>
+          <p class="section__text section__text--center">
+            Have questions about our programs or internship opportunities? Reach out to TechBridge.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <a href="techbridgebaslink@gmail.com" class="contact-card reveal">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Email</h3>
+            <p>techbridgebaslink@gmail.com</p>
+          </a>
+
+          <a href="https://www.linkedin.com/company/techbridge-services/" class="contact-card reveal" target="_blank" rel="noopener">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 10v7M7.5 7.2v.1M11.5 17v-4a2.5 2.5 0 0 1 5 0v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>LinkedIn</h3>
+            <p>TechBridge Services</p>
+          </a>
+
+          <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" class="contact-card reveal" target="_blank" rel="noopener">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.2 0-4 1.8-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8c0-.6.4-1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Facebook</h3>
+            <p>Baselink Services</p>
+          </a>
+
+          <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="contact-card contact-card--accent reveal" target="_blank" rel="noopener">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5V3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Apply</h3>
+            <p>Start your application</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="images/techbridge-logo.png" alt="TechBridge logo" class="footer__logo" />
+        <p class="footer__name">TechBridge by Baselink Services Limited</p>
+        <p class="footer__tagline">Bridging Learning to Real-World Experience</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h3 class="footer__heading">Navigate</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#internship">Internship</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Programs">
+        <h3 class="footer__heading">Programs</h3>
+        <ul>
+          <li>Data Analytics</li>
+          <li>Web Development</li>
+          <li><a href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Apply Now</a></li>
+          <li><a href="https://chat.whatsapp.com/ClAAKCRzYWk7WzLwB2FkLk?s=cl&p=a&iam=2target="_blank" rel="noopener">WhatsApp Community</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Connect">
+        <h3 class="footer__heading">Connect</h3>
+        <ul>
+          <li><a href="mailto:techbridgebaslink@gmail.com">techbridgebaslink@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> TechBridge by Baselink Services Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
