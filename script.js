@@ -147,3 +147,31 @@
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
+
+  /* ---------- Scroll-spy for Programs page jump-pills ---------- */
+  const jumpPills = Array.from(document.querySelectorAll('.jump-pill'));
+  if ('IntersectionObserver' in window && jumpPills.length) {
+    const targets = jumpPills
+      .map((p) => {
+        const href = p.getAttribute('href') || '';
+        return href.startsWith('#') ? document.querySelector(href) : null;
+      })
+      .filter(Boolean);
+
+    const jumpObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const id = '#' + entry.target.id;
+          jumpPills.forEach((pill) => {
+            const active = pill.getAttribute('href') === id;
+            pill.classList.toggle('is-active', active);
+            pill.style.borderColor = active ? 'var(--blue)' : '';
+            pill.style.color = active ? 'var(--blue)' : '';
+          });
+        });
+      },
+      { rootMargin: '-40% 0px -50% 0px', threshold: 0 }
+    );
+    targets.forEach((t) => jumpObserver.observe(t));
+  }

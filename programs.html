@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore TechBridge programs — Data Analytics and Web Development. Practical, focused learning experiences by Baselink Services Limited." />
+  <title>Programs | TechBridge by Baselink Services Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/image.png" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('tb-theme');
+        var dark = saved ? saved === 'dark'
+                         : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="index.html" class="logo" aria-label="TechBridge home">
+         <img src="images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited logo" class="logo__img" />
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="index.html#about" class="nav__link">About</a></li>
+        <li><a href="programs.html" class="nav__link is-active" aria-current="page">Programs</a></li>
+        <li><a href="index.html#internship" class="nav__link">Internship</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" type="button"
+                  aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </li>
+        <li>
+          <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary nav__cta" target="_blank" rel="noopener">Apply Now</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero">
+      <div class="container page-hero__inner reveal">
+        <span class="eyebrow">TechBridge Programs</span>
+        <h1 class="page-hero__title">Explore Our Programs</h1>
+        <p class="page-hero__text">
+          Develop practical skills through focused learning experiences designed to help you grow in technology.
+        </p>
+
+        <nav class="page-hero__jump" aria-label="Jump to a program">
+          <a href="#data-analytics" class="jump-pill">
+            <span class="jump-pill__dot jump-pill__dot--blue"></span>
+            Data Analytics
+          </a>
+          <a href="#web-development" class="jump-pill">
+            <span class="jump-pill__dot jump-pill__dot--cyan"></span>
+            Web Development
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAM 1: DATA ANALYTICS ============ -->
+    <section class="program-detail" id="data-analytics">
+      <div class="container program-detail__inner">
+        <div class="program-detail__visual program-card__visual--analytics reveal">
+          <svg viewBox="0 0 320 180" role="presentation" aria-hidden="true">
+            <rect x="24" y="112" width="34" height="44" rx="4" fill="#2563EB" opacity="0.85"/>
+            <rect x="72" y="84" width="34" height="72" rx="4" fill="#06B6D4" opacity="0.9"/>
+            <rect x="120" y="60" width="34" height="96" rx="4" fill="#2563EB" opacity="0.7"/>
+            <rect x="168" y="96" width="34" height="60" rx="4" fill="#06B6D4" opacity="0.75"/>
+            <rect x="216" y="44" width="34" height="112" rx="4" fill="#2563EB"/>
+            <polyline points="24,100 89,72 137,48 185,80 233,32" fill="none" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+            <circle cx="233" cy="32" r="6" fill="#06B6D4"/>
+          </svg>
+        </div>
+
+        <div class="program-detail__content reveal">
+          <span class="program-detail__index">Program 01</span>
+          <h2 class="program-detail__title">Data Analytics</h2>
+          <p class="program-detail__lead">
+            Develop an understanding of how data can be collected, organized, analyzed, and transformed
+            into meaningful insights that support better decisions.
+          </p>
+
+          <h3 class="program-detail__subhead">What you'll explore</h3>
+          <ul class="program-detail__list">
+            <li>How data is collected, organized, and prepared for analysis.</li>
+            <li>Ways to examine data and identify meaningful patterns.</li>
+            <li>How insights can be interpreted and used to support better decisions.</li>
+          </ul>
+
+          <div class="program-detail__actions">
+            <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary" target="_blank" rel="noopener">Apply for Internship</a>
+            <a href="#web-development" class="link-arrow">
+              Next: Web Development
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAM 2: WEB DEVELOPMENT ============ -->
+    <section class="program-detail program-detail--alt" id="web-development">
+      <div class="container program-detail__inner program-detail__inner--reverse">
+        <div class="program-detail__visual program-card__visual--web reveal">
+          <svg viewBox="0 0 320 180" role="presentation" aria-hidden="true">
+            <rect x="24" y="24" width="272" height="132" rx="10" fill="#101B36"/>
+            <rect x="24" y="24" width="272" height="26" rx="10" fill="#1E2A4A"/>
+            <circle cx="44" cy="37" r="5" fill="#06B6D4"/>
+            <circle cx="62" cy="37" r="5" fill="#2563EB"/>
+            <circle cx="80" cy="37" r="5" fill="#F8FAFC" opacity="0.4"/>
+            <rect x="46" y="72" width="120" height="10" rx="5" fill="#2563EB"/>
+            <rect x="46" y="92" width="90" height="10" rx="5" fill="#06B6D4" opacity="0.85"/>
+            <rect x="46" y="112" width="140" height="10" rx="5" fill="#F8FAFC" opacity="0.3"/>
+            <rect x="184" y="72" width="90" height="66" rx="8" fill="#2563EB" opacity="0.18"/>
+            <rect x="196" y="84" width="66" height="8" rx="4" fill="#06B6D4"/>
+            <rect x="196" y="100" width="50" height="8" rx="4" fill="#F8FAFC" opacity="0.4"/>
+            <rect x="196" y="116" width="58" height="8" rx="4" fill="#F8FAFC" opacity="0.25"/>
+          </svg>
+        </div>
+
+        <div class="program-detail__content reveal">
+          <span class="program-detail__index">Program 02</span>
+          <h2 class="program-detail__title">Web Development</h2>
+          <p class="program-detail__lead">
+            Learn how websites are structured, designed, and developed while building practical skills
+            in creating functional and responsive web experiences.
+          </p>
+
+          <h3 class="program-detail__subhead">What you'll explore</h3>
+          <ul class="program-detail__list">
+            <li>How websites are structured and organized.</li>
+            <li>How web interfaces are designed for clarity and usability.</li>
+            <li>How to build functional, responsive web experiences.</li>
+          </ul>
+
+          <div class="program-detail__actions">
+            <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary" target="_blank" rel="noopener">Apply for Internship</a>
+            <a href="index.html#internship" class="link-arrow">
+              Explore the Internship
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTERNSHIP CROSS-SELL ============ -->
+    <section class="section crosssell">
+      <div class="container crosssell__inner reveal">
+        <div>
+          <span class="eyebrow eyebrow--light">Next Step</span>
+          <h2 class="section__title section__title--light">Ready to put your skills into practice?</h2>
+          <p class="section__text section__text--light">
+            Take your learning further with the TechBridge 30-Day Practical Internship — hands-on
+            activities and project-based learning designed to help you apply what you know.
+          </p>
+        </div>
+        <a href="index.html#internship" class="btn btn--primary btn--lg">View the Internship</a>
+      </div>
+    </section>
+
+    <!-- ============ COMMUNITY ============ -->
+    <section class="section community" id="community">
+      <div class="container community__inner reveal">
+        <div class="community__content">
+          <h2 class="section__title section__title--light">Grow Together With the TechBridge Community</h2>
+          <p class="section__text section__text--light">
+            Connect with fellow learners, stay informed about TechBridge opportunities, and become part of
+            a community interested in learning and growing through technology.
+          </p>
+        </div>
+        <a href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="btn__icon"><path d="M20 3.9A11 11 0 0 0 3.5 17.5L2 22l4.6-1.5A11 11 0 1 0 20 3.9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 8.5c0 4 3 7 7 7 .6 0 1.5-.6 1.5-1.2l-1.8-1.1-1.1 1c-1.2-.5-2.4-1.7-2.9-2.9l1-1.1-1.1-1.8c-.6 0-1.2.9-1.2 1.5Z" fill="currentColor"/></svg>
+          Join Our WhatsApp Community
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="images/techbridge-logo.png" alt="TechBridge by Baselink Services Limited logo" class="logo__img" />
+        <p class="footer__name">TechBridge by Baselink Services Limited</p>
+        <p class="footer__tagline">Bridging Learning to Real-World Experience</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h3 class="footer__heading">Navigate</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="index.html#internship">Internship</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Programs">
+        <h3 class="footer__heading">Programs</h3>
+        <ul>
+          <li><a href="programs.html#data-analytics">Data Analytics</a></li>
+          <li><a href="programs.html#web-development">Web Development</a></li>
+          <li><a href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Apply Now</a></li>
+          <li><a href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS" target="_blank" rel="noopener">WhatsApp Community</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Connect">
+        <h3 class="footer__heading">Connect</h3>
+        <ul>
+          <li><a href="mailto:techbridgebaslink@gmail.com">techbridgebaslink@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> TechBridge by Baselink Services Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
