@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the TechBridge 30-Day Practical Internship journey — 8 progressive tasks from Day 1 to Day 26, building real web development skills step by step." />
+  <title>Internship Journey | TechBridge by Baselink Services Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('tb-theme');
+        var dark = saved ? saved === 'dark'
+                         : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="index.html" class="logo" aria-label="TechBridge home">
+        <img src="images/techbridge-logo.svg" alt="TechBridge by Baselink Services Limited logo" class="logo__img" />
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="index.html#about" class="nav__link">About</a></li>
+        <li><a href="programs.html" class="nav__link">Programs</a></li>
+        <li><a href="journey.html" class="nav__link is-active" aria-current="page">Internship</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" type="button"
+                  aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"
+                    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </li>
+        <li>
+          <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary nav__cta" target="_blank" rel="noopener">Apply Now</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ JOURNEY HERO ============ -->
+    <section class="page-hero">
+      <div class="container page-hero__inner reveal">
+        <span class="eyebrow">30-Day Practical Internship</span>
+        <h1 class="page-hero__title">Your Internship Journey</h1>
+        <p class="page-hero__text">
+          TechBridge provides a structured 30-day practical internship where participants progressively
+          develop their web development skills by completing practical projects. Over eight tasks, you
+          move from building your first page to assembling a complete internship platform.
+        </p>
+
+        <ul class="journey-stats" aria-label="Internship at a glance">
+          <li><strong>8</strong><span>Tasks</span></li>
+          <li><strong>30</strong><span>Days</span></li>
+          <li><strong>3</strong><span>Difficulty stages</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ROADMAP ============ -->
+    <section class="section journey" id="journey">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">The Roadmap</span>
+          <h2 class="section__title">Eight Tasks. One Growing Journey.</h2>
+          <p class="section__text section__text--center">
+            Each task builds on the last. Select any task to see what you'll be expected to build.
+          </p>
+        </div>
+
+        <div class="journey__layout">
+
+          <!-- ===== ROADMAP (left) ===== -->
+          <ol class="roadmap" id="roadmap" aria-label="Internship task roadmap">
+
+            <li class="roadmap__item" data-task="1">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">01</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 1</span>
+                  <span class="roadmap__title">Build the TechBridge Homepage</span>
+                  <span class="difficulty difficulty--beginner">Beginner</span>
+                </span>
+              </button>
+            </li>
+
+            <li class="roadmap__item" data-task="2">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">02</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 4</span>
+                  <span class="roadmap__title">Build the TechBridge Programs Experience</span>
+                  <span class="difficulty difficulty--beginner">Beginner</span>
+                </span>
+              </button>
+            </li>
+
+            <li class="roadmap__item" data-task="3">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">03</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 8</span>
+                  <span class="roadmap__title">Build the Internship Tasks Experience</span>
+                  <span class="difficulty difficulty--beginner">Beginner</span>
+                </span>
+              </button>
+            </li>
+
+            <li class="roadmap__item" data-task="4">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">04</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 11</span>
+                  <span class="roadmap__title">Build an Interactive Task Tracker</span>
+                  <span class="difficulty difficulty--intermediate">Beginner → Intermediate</span>
+                </span>
+              </button>
+            </li>
+
+            <li class="roadmap__item" data-task="5">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">05</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 15</span>
+                  <span class="roadmap__title">Build the Intern Registration Experience</span>
+                  <span class="difficulty difficulty--intermediate">Intermediate</span>
+                </span>
+              </button>
+            </li>
+
+            <li class="roadmap__item" data-task="6">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">06</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 19</span>
+                  <span class="roadmap__title">Build the Task Submission System</span>
+                  <span class="difficulty difficulty--intermediate">Intermediate</span>
+                </span>
+              </button>
+            </li>
+
+            <li class="roadmap__item" data-task="7">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">07</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 22</span>
+                  <span class="roadmap__title">Build the Intern Dashboard</span>
+                  <span class="difficulty difficulty--advanced">Intermediate → Advanced</span>
+                </span>
+              </button>
+            </li>
+
+            <li class="roadmap__item" data-task="8">
+              <button class="roadmap__node" type="button" aria-controls="task-detail" aria-expanded="false">
+                <span class="roadmap__step">08</span>
+                <span class="roadmap__meta">
+                  <span class="roadmap__day">Day 26</span>
+                  <span class="roadmap__title">Build the Complete TechBridge Internship Platform</span>
+                  <span class="difficulty difficulty--advanced">Advanced</span>
+                </span>
+              </button>
+            </li>
+
+          </ol>
+
+          <!-- ===== DETAIL PANEL (right, sticky on desktop) ===== -->
+          <aside class="task-detail" id="task-detail" aria-live="polite">
+
+            <!-- Task 1 -->
+            <article class="task-detail__panel" data-task="1">
+              <span class="task-detail__day">Day 1 · Task 01</span>
+              <h3 class="task-detail__title">Build the TechBridge Homepage</h3>
+              <p class="task-detail__desc">
+                Create the first version of the TechBridge website using HTML and CSS.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>A foundational homepage that introduces TechBridge and demonstrates your first steps in HTML structure and CSS styling.</p>
+              </div>
+              <span class="difficulty difficulty--beginner">Beginner</span>
+            </article>
+
+            <!-- Task 2 -->
+            <article class="task-detail__panel" data-task="2">
+              <span class="task-detail__day">Day 4 · Task 02</span>
+              <h3 class="task-detail__title">Build the TechBridge Programs Experience</h3>
+              <p class="task-detail__desc">
+                Create a Programs experience that presents TechBridge's available learning programs.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>An interface that clearly presents TechBridge's programs — Data Analytics and Web Development — in a structured, scannable way.</p>
+              </div>
+              <span class="difficulty difficulty--beginner">Beginner</span>
+            </article>
+
+            <!-- Task 3 -->
+            <article class="task-detail__panel" data-task="3">
+              <span class="task-detail__day">Day 8 · Task 03</span>
+              <h3 class="task-detail__title">Build the Internship Tasks Experience</h3>
+              <p class="task-detail__desc">
+                Create an interface that presents the TechBridge internship tasks and helps users understand the internship journey.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>A page that lays out the eight internship tasks so visitors can understand the sequence, timing, and progression at a glance.</p>
+              </div>
+              <span class="difficulty difficulty--beginner">Beginner</span>
+            </article>
+
+            <!-- Task 4 -->
+            <article class="task-detail__panel" data-task="4">
+              <span class="task-detail__day">Day 11 · Task 04</span>
+              <h3 class="task-detail__title">Build an Interactive Task Tracker</h3>
+              <p class="task-detail__desc">
+                Use JavaScript to make the internship task experience interactive and allow progress to be tracked.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>An interactive layer on top of the tasks experience — enabling progress to be marked, tracked, and reflected in the interface.</p>
+              </div>
+              <span class="difficulty difficulty--intermediate">Beginner → Intermediate</span>
+            </article>
+
+            <!-- Task 5 -->
+            <article class="task-detail__panel" data-task="5">
+              <span class="task-detail__day">Day 15 · Task 05</span>
+              <h3 class="task-detail__title">Build the Intern Registration Experience</h3>
+              <p class="task-detail__desc">
+                Create a professional registration/onboarding interface for TechBridge interns.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>An onboarding interface that welcomes new interns and collects the information needed to begin the internship.</p>
+              </div>
+              <span class="difficulty difficulty--intermediate">Intermediate</span>
+            </article>
+
+            <!-- Task 6 -->
+            <article class="task-detail__panel" data-task="6">
+              <span class="task-detail__day">Day 19 · Task 06</span>
+              <h3 class="task-detail__title">Build the Task Submission System</h3>
+              <p class="task-detail__desc">
+                Create an interface through which interns can prepare and submit their task work.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>A submission interface that lets interns prepare, organize, and submit their completed task work.</p>
+              </div>
+              <span class="difficulty difficulty--intermediate">Intermediate</span>
+            </article>
+
+            <!-- Task 7 -->
+            <article class="task-detail__panel" data-task="7">
+              <span class="task-detail__day">Day 22 · Task 07</span>
+              <h3 class="task-detail__title">Build the Intern Dashboard</h3>
+              <p class="task-detail__desc">
+                Create a dashboard where an intern can view their profile, progress, tasks, and submissions.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>A personal dashboard that brings together profile details, progress, tasks, and submissions in one view.</p>
+              </div>
+              <span class="difficulty difficulty--advanced">Intermediate → Advanced</span>
+            </article>
+
+            <!-- Task 8 -->
+            <article class="task-detail__panel" data-task="8">
+              <span class="task-detail__day">Day 26 · Task 08</span>
+              <h3 class="task-detail__title">Build the Complete TechBridge Internship Platform</h3>
+              <p class="task-detail__desc">
+                Combine the different components created during the internship into a complete TechBridge platform.
+              </p>
+              <div class="task-detail__build">
+                <span class="task-detail__label">What you'll build</span>
+                <p>A unified platform that connects the homepage, programs, tasks, tracker, registration, submissions, and dashboard into one cohesive experience.</p>
+              </div>
+              <span class="difficulty difficulty--advanced">Advanced</span>
+            </article>
+
+          </aside>
+        </div>
+
+        <!-- ===== DIFFICULTY LEGEND ===== -->
+        <div class="legend reveal">
+          <h3 class="legend__title">Difficulty Progression</h3>
+          <ul class="legend__items">
+            <li>
+              <span class="difficulty difficulty--beginner">Beginner</span>
+              <span class="legend__desc">Early tasks focus on structure and styling fundamentals.</span>
+            </li>
+            <li>
+              <span class="difficulty difficulty--intermediate">Intermediate</span>
+              <span class="legend__desc">Middle tasks introduce interactivity and system-building.</span>
+            </li>
+            <li>
+              <span class="difficulty difficulty--advanced">Advanced</span>
+              <span class="legend__desc">Late tasks integrate components into complete platforms.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ CTA STRIP ============ -->
+    <section class="section crosssell">
+      <div class="container crosssell__inner reveal">
+        <div>
+          <span class="eyebrow eyebrow--light">Ready to Begin?</span>
+          <h2 class="section__title section__title--light">Start your 30-Day Practical Internship</h2>
+          <p class="section__text section__text--light">
+            Apply to join the next cohort and begin building real projects from Day 1.
+          </p>
+        </div>
+        <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn--primary btn--lg" target="_blank" rel="noopener">Start Your Application</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="images/techbridge-logo.svg" alt="TechBridge logo" class="footer__logo" />
+        <p class="footer__name">TechBridge by Baselink Services Limited</p>
+        <p class="footer__tagline">Bridging Learning to Real-World Experience</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h3 class="footer__heading">Navigate</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="journey.html">Internship</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Programs">
+        <h3 class="footer__heading">Programs</h3>
+        <ul>
+          <li><a href="programs.html#data-analytics">Data Analytics</a></li>
+          <li><a href="programs.html#web-development">Web Development</a></li>
+          <li><a href="https://forms.gle/8EbdSy5ttGfLZfjv5" target="_blank" rel="noopener">Apply Now</a></li>
+          <li><a href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS" target="_blank" rel="noopener">WhatsApp Community</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Connect">
+        <h3 class="footer__heading">Connect</h3>
+        <ul>
+          <li><a href="mailto:techbridgebaslink@gmail.com">techbridgebaslink@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> TechBridge by Baselink Services Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

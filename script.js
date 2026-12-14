@@ -175,3 +175,43 @@
     );
     targets.forEach((t) => jumpObserver.observe(t));
   }
+
+    /* ---------- Internship Journey: roadmap interaction ---------- */
+  const roadmapItems = Array.from(document.querySelectorAll('.roadmap__item'));
+  const detailPanels = Array.from(document.querySelectorAll('.task-detail__panel'));
+
+  if (roadmapItems.length && detailPanels.length) {
+    const activateTask = (taskNum) => {
+      roadmapItems.forEach((item) => {
+        const isActive = item.dataset.task === String(taskNum);
+        item.classList.toggle('is-active', isActive);
+        const btn = item.querySelector('.roadmap__node');
+        if (btn) btn.setAttribute('aria-expanded', String(isActive));
+      });
+      detailPanels.forEach((panel) => {
+        panel.classList.toggle('is-visible', panel.dataset.task === String(taskNum));
+      });
+    };
+
+    roadmapItems.forEach((item) => {
+      const btn = item.querySelector('.roadmap__node');
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        activateTask(item.dataset.task);
+      });
+    });
+
+    // Default: activate Task 1 on load
+    activateTask(1);
+
+    // Optional: support deep links like journey.html#task-5
+    const hashMatch = window.location.hash.match(/^#task-(\d)$/);
+    if (hashMatch) {
+      const n = hashMatch[1];
+      if (document.querySelector(`.roadmap__item[data-task="${n}"]`)) {
+        activateTask(n);
+        const target = document.querySelector(`.roadmap__item[data-task="${n}"]`);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+  }
